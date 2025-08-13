@@ -1,0 +1,4 @@
+fare_id,rider_category_id,price
+1,2,0.85
+2,2,1.25
+1,3,0.00

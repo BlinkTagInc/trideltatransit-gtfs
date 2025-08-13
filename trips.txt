@@ -1,0 +1,998 @@
+route_id,service_id,trip_id,trip_headsign,direction_id,block_id,shape_id
+"370",1,21,"Westbound Pittsburg-Bay Point BART",1,101,50
+"371",1,22,"Eastbound Antioch BART",0,101,78
+"375",1,36,"Eastbound Slatten Ranch Center",0,101,49
+"375",1,92,"Eastbound Antioch BART",1,101,48
+"373",1,541,"Eastbound Brentwood Park & Ride",0,101,27
+"373",1,542,"Eastbound Antioch BART",1,102,26
+"375",1,543,"Eastbound Slatten Ranch Center",0,102,49
+"375",1,544,"Eastbound Antioch BART",1,102,48
+"377",1,545,"Hillcrest",0,102,45
+"377",1,546,"Westbound Antioch BART",1,102,44
+"370",1,547,"Westbound Pittsburg-Bay Point BART",1,102,50
+"374",1,548,"Loop Pittsburg-Bay Point BART",0,102,25
+"370",1,549,"Eastbound Antioch BART",0,102,51
+"375",1,550,"Eastbound Slatten Ranch Center",0,102,49
+"375",1,551,"Eastbound Antioch BART",1,102,48
+"370",1,552,"Westbound Pittsburg-Bay Point BART",1,102,50
+"371",1,553,"Eastbound Antioch BART",0,102,78
+"361",1,554,"Eastbound Antioch BART",1,102,85
+"370",1,555,"Westbound Pittsburg-Bay Point BART",1,102,50
+"372",1,556,"Eastbound Los Medanos College",0,102,54
+"372",1,557,"Loop Pittsburg-Bay Point BART",1,102,55
+"370",1,558,"Eastbound Antioch BART",0,103,51
+"370",1,559,"Westbound Pittsburg-Bay Point BART",1,103,50
+"370",1,560,"Eastbound Antioch BART",0,103,51
+"370",1,561,"Westbound Pittsburg-Bay Point BART",1,104,50
+"371",1,562,"Eastbound Antioch BART",0,104,78
+"362",1,563,"Eastbound Blue Goose Park",0,104,84
+"371",1,564,"Loop Pittsburg-Bay Point BART",1,105,28
+"372",1,565,"Eastbound Los Medanos College",0,105,54
+"372",1,566,"Loop Pittsburg-Bay Point BART",1,105,55
+"370",1,567,"Eastbound Antioch BART",0,105,51
+"371",1,568,"Loop Pittsburg-Bay Point BART",1,105,28
+"370",1,569,"Eastbound Antioch BART",0,105,51
+"373",1,570,"Eastbound Brentwood Park & Ride",0,105,27
+"373",1,571,"Eastbound Antioch BART",1,105,26
+"370",1,572,"Westbound Pittsburg-Bay Point BART",1,105,50
+"372",1,573,"Eastbound Los Medanos College",0,105,54
+"372",1,574,"Loop Pittsburg-Bay Point BART",1,105,55
+"370",1,575,"Eastbound Antioch BART",0,105,51
+"373",1,576,"Eastbound Brentwood Park & Ride",0,105,27
+"373",1,577,"Eastbound Antioch BART",1,105,26
+"373",1,578,"Eastbound Antioch BART",1,106,26
+"370",1,579,"Westbound Pittsburg-Bay Point BART",1,106,50
+"370",1,582,"Eastbound Antioch BART",0,106,51
+"375",1,583,"Eastbound Slatten Ranch Center",0,106,49
+"375",1,584,"Eastbound Antioch BART",1,106,48
+"377",1,585,"Hillcrest",0,106,45
+"377",1,586,"Westbound Antioch BART",1,106,44
+"370",1,587,"Westbound Pittsburg-Bay Point BART",1,106,50
+"374",1,588,"Loop Pittsburg-Bay Point BART",0,106,25
+"370",1,589,"Eastbound Antioch BART",0,106,51
+"376",1,590,"Eastbound Kaiser",0,106,47
+"376",1,591,"Westbound Antioch BART",1,106,46
+"375",1,592,"Eastbound Slatten Ranch Center",0,106,49
+"375",1,593,"Eastbound Antioch BART",1,106,48
+"370",1,594,"Westbound Pittsburg-Bay Point BART",1,106,50
+"371",1,595,"Eastbound Antioch BART",0,106,78
+"377",1,596,"Hillcrest",0,106,45
+"377",1,597,"Westbound Antioch BART",1,106,44
+"370",1,598,"Westbound Pittsburg-Bay Point BART",1,106,50
+"372",1,599,"Eastbound Los Medanos College",0,106,54
+"377",1,600,"Hillcrest",0,107,45
+"377",1,601,"Westbound Antioch BART",1,107,44
+"376",1,602,"Eastbound Kaiser",0,107,47
+"376",1,603,"Westbound Antioch BART",1,107,46
+"371",1,604,"Loop Pittsburg-Bay Point BART",1,108,28
+"372",1,605,"Eastbound Los Medanos College",0,108,54
+"360",1,606,"Eastbound Antioch High School",0,108,9
+"375",1,607,"Eastbound Slatten Ranch Center",0,108,49
+"375",1,608,"Eastbound Antioch BART",1,108,48
+"371",1,609,"Loop Pittsburg-Bay Point BART",1,108,28
+"370",1,610,"Eastbound Antioch BART",0,108,51
+"375",1,611,"Eastbound Slatten Ranch Center",0,108,49
+"375",1,612,"Eastbound Antioch BART",1,108,48
+"370",1,613,"Westbound Pittsburg-Bay Point BART",1,108,50
+"371",1,614,"Eastbound Antioch BART",0,108,78
+"377",1,615,"Hillcrest",0,108,45
+"377",1,616,"Westbound Antioch BART",1,108,44
+"376",1,617,"Eastbound Kaiser",0,108,47
+"376",1,618,"Westbound Antioch BART",1,108,46
+"377",1,619,"Hillcrest",0,108,45
+"377",1,620,"Westbound Antioch BART",1,108,44
+"371",1,621,"Loop Pittsburg-Bay Point BART",1,108,28
+"372",1,622,"Eastbound Los Medanos College",0,108,54
+"373",1,623,"Eastbound Antioch BART",1,109,26
+"370",1,624,"Westbound Pittsburg-Bay Point BART",1,109,50
+"374",1,625,"Loop Pittsburg-Bay Point BART",0,109,25
+"371",1,626,"Eastbound Antioch BART",0,109,78
+"370",1,627,"Westbound Pittsburg-Bay Point BART",1,109,50
+"372",1,628,"Eastbound Los Medanos College",0,109,54
+"372",1,629,"Loop Pittsburg-Bay Point BART",1,109,55
+"370",1,630,"Eastbound Antioch BART",0,109,51
+"373",1,631,"Eastbound Brentwood Park & Ride & Westbound American Ave",0,109,43
+"373",1,632,"Eastbound Antioch BART",1,109,42
+"376",1,633,"Eastbound Kaiser",0,109,47
+"376",1,634,"Westbound Antioch BART",1,109,46
+"370",1,635,"Westbound Pittsburg-Bay Point BART",1,109,50
+"374",1,636,"Loop Pittsburg-Bay Point BART",0,109,25
+"370",1,637,"Eastbound Antioch BART",0,110,51
+"370",1,638,"Westbound Pittsburg-Bay Point BART",1,110,50
+"371",1,639,"Eastbound Antioch BART",0,110,78
+"360",1,640,"Eastbound Los Medanos College",1,110,8
+"376",1,641,"Westbound Antioch BART",1,111,46
+"377",1,642,"Hillcrest",0,111,45
+"377",1,643,"Westbound Antioch BART",1,111,44
+"370",1,644,"Westbound Pittsburg-Bay Point BART",1,111,50
+"372",1,645,"Eastbound Los Medanos College",0,111,54
+"372",1,646,"Loop Pittsburg-Bay Point BART",1,111,55
+"370",1,647,"Eastbound Antioch BART",0,111,51
+"375",1,648,"Eastbound Slatten Ranch Center",0,111,49
+"375",1,649,"Eastbound Antioch BART",1,111,48
+"376",1,650,"Eastbound Kaiser",0,111,47
+"376",1,651,"Westbound Antioch BART",1,111,46
+"377",1,652,"Hillcrest",0,111,45
+"377",1,653,"Westbound Antioch BART",1,111,44
+"370",1,654,"Westbound Pittsburg-Bay Point BART",1,111,50
+"371",1,655,"Eastbound Antioch BART",0,111,78
+"370",1,656,"Westbound Pittsburg-Bay Point BART",1,111,50
+"372",1,657,"Eastbound Los Medanos College",0,111,54
+"372",1,658,"Loop Pittsburg-Bay Point BART",1,111,55
+"370",1,659,"Eastbound Antioch BART",0,111,51
+"375",1,660,"Eastbound Slatten Ranch Center",0,111,49
+"375",1,661,"Eastbound Antioch BART",1,111,48
+"373",1,662,"Eastbound Antioch BART",1,112,26
+"370",1,663,"Westbound Pittsburg-Bay Point BART",1,112,50
+"372",1,664,"Eastbound Los Medanos College",0,112,54
+"372",1,665,"Loop Pittsburg-Bay Point BART",1,112,55
+"371",1,666,"Loop Pittsburg-Bay Point BART",1,112,28
+"370",1,667,"Eastbound Antioch BART",0,112,51
+"370",1,668,"Westbound Pittsburg-Bay Point BART",1,112,50
+"371",1,669,"Eastbound Antioch BART",0,112,78
+"360",1,670,"Eastbound Los Medanos College",1,112,8
+"372",1,671,"Loop Pittsburg-Bay Point BART",1,112,55
+"370",1,672,"Eastbound Antioch BART",0,112,51
+"371",1,673,"Loop Pittsburg-Bay Point BART",1,112,28
+"370",1,674,"Eastbound Antioch BART",0,112,51
+"373",1,675,"Eastbound Brentwood Park & Ride",0,112,27
+"373",1,676,"Eastbound Antioch BART",1,112,26
+"371",1,677,"Loop Pittsburg-Bay Point BART",1,113,28
+"372",1,678,"Eastbound Los Medanos College",0,113,54
+"372",1,679,"Loop Pittsburg-Bay Point BART",1,113,55
+"200X",1,680,"Westbound Amtrak Express",1,114,82
+"200X",1,681,"Eastbound Pittsburg-Bay Point BART Express",0,114,83
+"370",1,682,"Eastbound Antioch BART",0,114,51
+"370",1,683,"Eastbound Antioch BART",0,115,51
+"376",1,684,"Eastbound Kaiser",0,115,47
+"376",1,685,"Westbound Antioch BART",1,115,46
+"377",1,686,"Hillcrest",0,115,45
+"377",1,687,"Westbound Antioch BART",1,115,44
+"376",1,688,"Eastbound Kaiser",0,115,47
+"376",1,689,"Westbound Antioch BART",1,115,46
+"370",1,690,"Westbound Pittsburg-Bay Point BART",1,115,50
+"371",1,691,"Eastbound Antioch BART",0,115,78
+"375",1,692,"Eastbound Slatten Ranch Center",0,115,49
+"375",1,693,"Eastbound Antioch BART",1,115,48
+"370",1,694,"Westbound Pittsburg-Bay Point BART",1,115,50
+"371",1,695,"Eastbound Antioch BART",0,115,78
+"370",1,696,"Westbound Pittsburg-Bay Point BART",1,115,50
+"372",1,697,"Eastbound Los Medanos College",0,115,54
+"372",1,698,"Loop Pittsburg-Bay Point BART",1,115,55
+"371",1,699,"Eastbound Antioch BART",0,116,78
+"370",1,700,"Westbound Pittsburg-Bay Point BART",1,116,50
+"374",1,701,"Loop Pittsburg-Bay Point BART",0,116,25
+"370",1,702,"Eastbound Antioch BART",0,116,51
+"377",1,703,"Hillcrest",0,116,45
+"377",1,704,"Westbound Antioch BART",1,116,44
+"370",1,705,"Westbound Pittsburg-Bay Point BART",1,116,50
+"371",1,706,"Eastbound Antioch BART",0,116,78
+"375",1,707,"Eastbound Slatten Ranch Center",0,116,49
+"375",1,708,"Eastbound Antioch BART",1,116,48
+"371",1,709,"Loop Pittsburg-Bay Point BART",1,116,28
+"372",1,710,"Eastbound Los Medanos College",0,116,54
+"372",1,711,"Loop Pittsburg-Bay Point BART",1,116,55
+"370",1,712,"Eastbound Antioch BART",0,116,51
+"375",1,713,"Eastbound Slatten Ranch Center",0,116,49
+"375",1,714,"Eastbound Antioch BART",1,116,48
+"373",1,715,"Eastbound Brentwood Park & Ride",0,116,27
+"373",1,716,"Eastbound Antioch BART",1,116,26
+"374",1,717,"Loop Pittsburg-Bay Point BART",0,117,25
+"200X",1,718,"Westbound Amtrak Express",1,117,82
+"200X",1,719,"Eastbound Pittsburg-Bay Point BART Express",0,117,83
+"370",1,720,"Eastbound Antioch BART",0,117,51
+"375",1,721,"Eastbound Slatten Ranch Center",0,117,49
+"375",1,722,"Eastbound Antioch BART",1,117,48
+"370",1,723,"Westbound Pittsburg-Bay Point BART",1,117,50
+"371",1,724,"Eastbound Antioch BART",0,117,78
+"373",1,725,"Eastbound Antioch BART",1,117,26
+"370",1,726,"Westbound Pittsburg-Bay Point BART",1,117,50
+"372",1,727,"Loop Pittsburg-Bay Point BART",1,118,55
+"370",1,728,"Eastbound Antioch BART",0,118,51
+"371",1,729,"Loop Pittsburg-Bay Point BART",1,118,28
+"370",1,730,"Eastbound Antioch BART",0,118,51
+"373",1,731,"Eastbound Antioch BART",1,119,26
+"361",1,732,"Eastbound Kaiser",0,119,68
+"373",1,733,"Eastbound Brentwood Park & Ride & Westbound American Ave",0,120,43
+"373",1,734,"Eastbound Antioch BART",1,120,42
+"375",1,735,"Eastbound Slatten Ranch Center",0,120,49
+"375",1,736,"Eastbound Antioch BART",1,120,48
+"376",1,737,"Eastbound Kaiser",0,120,47
+"376",1,738,"Westbound Antioch BART",1,120,46
+"371",1,739,"Loop Pittsburg-Bay Point BART",1,120,28
+"374",1,740,"Loop Pittsburg-Bay Point BART",0,120,25
+"370",1,743,"Eastbound Antioch BART",0,120,51
+"371",1,744,"Loop Pittsburg-Bay Point BART",1,120,28
+"370",1,745,"Eastbound Antioch BART",0,120,51
+"373",1,746,"Eastbound Brentwood Park & Ride",0,120,27
+"373",1,747,"Eastbound Antioch BART",1,120,26
+"370",1,748,"Westbound Pittsburg-Bay Point BART",1,121,50
+"371",1,749,"Eastbound Antioch BART",0,121,78
+"370",1,750,"Westbound Pittsburg-Bay Point BART",1,121,50
+"372",1,751,"Eastbound Los Medanos College",0,121,54
+"372",1,752,"Loop Pittsburg-Bay Point BART",1,121,55
+"370",1,753,"Eastbound Antioch BART",0,121,51
+"373",1,754,"Eastbound Brentwood Park & Ride",0,121,27
+"373",1,755,"Eastbound Antioch BART",1,121,26
+"370",1,758,"Eastbound Antioch BART",0,121,51
+"375",1,759,"Eastbound Slatten Ranch Center",0,121,49
+"375",1,760,"Eastbound Antioch BART",1,121,48
+"376",1,761,"Eastbound Kaiser",0,121,47
+"376",1,762,"Westbound Antioch BART",1,121,46
+"370",1,763,"Westbound Pittsburg-Bay Point BART",1,121,50
+"371",1,764,"Loop Pittsburg-Bay Point BART",1,122,28
+"372",1,765,"Eastbound Los Medanos College",0,122,54
+"360",1,766,"Eastbound Antioch High School",0,122,9
+"371",1,767,"Eastbound Antioch BART",0,123,78
+"373",1,768,"Eastbound Brentwood Park & Ride",0,123,27
+"373",1,769,"Eastbound Antioch BART",1,123,26
+"370",1,770,"Westbound Pittsburg-Bay Point BART",1,123,50
+"372",1,771,"Eastbound Los Medanos College",0,123,54
+"372",1,772,"Loop Pittsburg-Bay Point BART",1,123,55
+"370",1,773,"Eastbound Antioch BART",0,123,51
+"371",1,774,"Loop Pittsburg-Bay Point BART",1,123,28
+"370",1,775,"Eastbound Antioch BART",0,123,51
+"372",1,776,"Loop Pittsburg-Bay Point BART",1,124,55
+"370",1,777,"Eastbound Antioch BART",0,124,51
+"373",1,778,"Eastbound Brentwood Park & Ride",0,124,27
+"373",1,779,"Eastbound Antioch BART",1,124,26
+"370",1,780,"Westbound Pittsburg-Bay Point BART",1,124,50
+"372",1,781,"Eastbound Los Medanos College",0,124,54
+"372",1,782,"Loop Pittsburg-Bay Point BART",1,124,55
+"370",1,783,"Eastbound Antioch BART",0,124,51
+"375",1,784,"Eastbound Slatten Ranch Center",0,124,49
+"375",1,785,"Eastbound Antioch BART",1,124,48
+"370",1,786,"Westbound Pittsburg-Bay Point BART",1,124,50
+"374",1,787,"Loop Pittsburg-Bay Point BART",0,124,25
+"371",1,788,"Eastbound Antioch BART",0,124,78
+"373",1,789,"Eastbound Brentwood Park & Ride",0,124,27
+"373",1,790,"Eastbound Antioch BART",1,124,26
+"370",1,791,"Westbound Pittsburg-Bay Point BART",1,124,50
+"370",1,792,"Eastbound Antioch BART",0,124,51
+"373",1,793,"Eastbound Brentwood Park & Ride",0,124,27
+"360",1,794,"Eastbound Antioch High School",0,125,9
+"371",1,797,"Eastbound Antioch BART",0,125,78
+"373",1,798,"Eastbound Brentwood Park & Ride",0,125,27
+"373",1,799,"Eastbound Antioch BART",1,125,26
+"370",1,800,"Westbound Pittsburg-Bay Point BART",1,125,50
+"372",1,801,"Eastbound Los Medanos College",0,125,54
+"372",1,802,"Loop Pittsburg-Bay Point BART",1,125,55
+"370",1,803,"Eastbound Antioch BART",0,125,51
+"371",1,804,"Loop Pittsburg-Bay Point BART",1,125,28
+"370",1,805,"Eastbound Antioch BART",0,125,51
+"370",1,806,"Eastbound Antioch BART",0,126,51
+"360",1,807,"Eastbound Los Medanos College",1,126,8
+"372",1,808,"Loop Pittsburg-Bay Point BART",1,126,55
+"370",1,809,"Eastbound Antioch BART",0,126,51
+"375",1,810,"Eastbound Slatten Ranch Center",0,126,49
+"375",1,811,"Eastbound Antioch BART",1,126,48
+"377",1,812,"Hillcrest",0,126,45
+"377",1,813,"Westbound Antioch BART",1,126,44
+"375",1,814,"Eastbound Slatten Ranch Center",0,126,49
+"375",1,815,"Eastbound Antioch BART",1,126,48
+"373",1,816,"Eastbound Brentwood Park & Ride",0,126,27
+"373",1,817,"Eastbound Antioch BART",1,126,26
+"373",1,818,"Eastbound Brentwood Park & Ride & Westbound American Ave",0,127,43
+"373",1,819,"Eastbound Antioch BART",1,127,42
+"370",1,820,"Westbound Pittsburg-Bay Point BART",1,127,50
+"371",1,821,"Eastbound Antioch BART",0,127,78
+"370",1,822,"Westbound Pittsburg-Bay Point BART",1,127,50
+"372",1,823,"Eastbound Los Medanos College",0,127,54
+"372",1,824,"Loop Pittsburg-Bay Point BART",1,127,55
+"370",1,825,"Eastbound Antioch BART",0,127,51
+"375",1,826,"Eastbound Slatten Ranch Center",0,128,49
+"375",1,827,"Eastbound Antioch BART",1,128,48
+"376",1,829,"Eastbound Kaiser",0,128,47
+"376",1,830,"Westbound Antioch BART",1,128,46
+"373",1,831,"Eastbound Brentwood Park & Ride",0,128,27
+"373",1,832,"Eastbound Antioch BART",1,128,26
+"370",1,833,"Westbound Pittsburg-Bay Point BART",1,128,50
+"372",1,834,"Eastbound Los Medanos College",0,128,54
+"372",1,835,"Loop Pittsburg-Bay Point BART",1,128,55
+"374",1,836,"Loop Pittsburg-Bay Point BART",0,128,25
+"370",1,837,"Eastbound Antioch BART",0,128,51
+"373",1,838,"Eastbound Brentwood Park & Ride",0,128,27
+"373",1,839,"Eastbound Antioch BART",1,128,26
+"375",1,840,"Eastbound Slatten Ranch Center",0,128,49
+"375",1,841,"Eastbound Antioch BART",1,128,48
+"370",1,842,"Westbound Pittsburg-Bay Point BART",1,128,50
+"371",1,843,"Eastbound Antioch BART",0,128,78
+"373",1,844,"Eastbound Antioch BART",1,129,26
+"370",1,845,"Westbound Pittsburg-Bay Point BART",1,129,50
+"372",1,846,"Eastbound Los Medanos College",0,129,54
+"372",1,847,"Loop Pittsburg-Bay Point BART",1,129,55
+"374",1,848,"Loop Pittsburg-Bay Point BART",0,129,25
+"370",1,849,"Eastbound Antioch BART",0,129,51
+"373",1,850,"Eastbound Brentwood Park & Ride",0,129,27
+"373",1,851,"Eastbound Antioch BART",1,129,26
+"370",1,852,"Westbound Pittsburg-Bay Point BART",1,129,50
+"372",1,853,"Eastbound Los Medanos College",0,129,54
+"372",1,854,"Loop Pittsburg-Bay Point BART",1,129,55
+"370",1,855,"Eastbound Antioch BART",0,129,51
+"377",1,856,"Hillcrest",0,129,45
+"377",1,859,"Westbound Antioch BART",1,129,44
+"371",1,866,"Loop Pittsburg-Bay Point BART",1,129,28
+"371",1,867,"Loop Pittsburg-Bay Point BART",1,130,28
+"200X",1,868,"Westbound Amtrak Express",1,130,82
+"200X",1,869,"Eastbound Pittsburg-Bay Point BART Express",0,130,83
+"374",1,870,"Loop Pittsburg-Bay Point BART",0,130,25
+"370",1,871,"Eastbound Antioch BART",0,130,51
+"376",1,876,"Eastbound Kaiser",0,130,47
+"376",1,877,"Westbound Antioch BART",1,130,46
+"377",1,878,"Hillcrest",0,130,45
+"377",1,879,"Westbound Antioch BART",1,130,44
+"376",1,880,"Eastbound Kaiser",0,130,47
+"376",1,881,"Westbound Antioch BART",1,130,46
+"377",1,882,"Hillcrest",0,130,45
+"377",1,883,"Westbound Antioch BART",1,130,44
+"371",1,884,"Loop Pittsburg-Bay Point BART",1,130,28
+"370",1,885,"Eastbound Antioch BART",0,130,51
+"360",1,886,"Eastbound Los Medanos College",1,131,8
+"372",1,887,"Loop Pittsburg-Bay Point BART",1,131,55
+"375",1,888,"Eastbound Slatten Ranch Center",0,131,49
+"375",1,889,"Eastbound Antioch BART",1,131,48
+"370",1,890,"Westbound Pittsburg-Bay Point BART",1,131,50
+"371",1,891,"Eastbound Antioch BART",0,131,78
+"360",1,892,"Eastbound Antioch High School",0,131,9
+"370",1,896,"Westbound Pittsburg-Bay Point BART",1,131,50
+"372",1,897,"Eastbound Los Medanos College",0,131,54
+"370",1,899,"Eastbound Antioch BART",0,132,51
+"371",1,900,"Loop Pittsburg-Bay Point BART",1,132,28
+"370",1,901,"Eastbound Antioch BART",0,132,51
+"376",1,902,"Eastbound Kaiser",0,132,47
+"376",1,903,"Westbound Antioch BART",1,132,46
+"371",1,904,"Loop Pittsburg-Bay Point BART",1,132,28
+"370",1,907,"Eastbound Antioch BART",0,132,51
+"360",1,908,"Eastbound Los Medanos College",1,132,8
+"360",1,909,"Eastbound Antioch High School",0,132,9
+"375",1,910,"Eastbound Slatten Ranch Center",0,133,49
+"375",1,912,"Eastbound Antioch BART",1,133,48
+"370",1,913,"Westbound Pittsburg-Bay Point BART",1,133,50
+"371",1,914,"Eastbound Antioch BART",0,133,78
+"373",1,915,"Eastbound Brentwood Park & Ride",0,133,27
+"373",1,916,"Eastbound Antioch BART",1,133,26
+"370",1,917,"Westbound Pittsburg-Bay Point BART",1,133,50
+"372",1,918,"Eastbound Los Medanos College",0,133,54
+"372",1,919,"Loop Pittsburg-Bay Point BART",1,133,55
+"374",1,920,"Loop Pittsburg-Bay Point BART",0,133,25
+"371",1,921,"Eastbound Antioch BART",0,133,78
+"373",1,925,"Eastbound Brentwood Park & Ride",0,133,27
+"373",1,926,"Eastbound Antioch BART",1,133,26
+"375",1,928,"Eastbound Slatten Ranch Center",0,133,49
+"375",1,929,"Eastbound Antioch BART",1,133,48
+"371",1,930,"Loop Pittsburg-Bay Point BART",1,134,28
+"370",1,931,"Eastbound Antioch BART",0,134,51
+"373",1,932,"Eastbound Brentwood Park & Ride",0,134,27
+"373",1,933,"Eastbound Antioch BART",1,134,26
+"371",1,936,"Loop Pittsburg-Bay Point BART",1,134,28
+"370",1,937,"Eastbound Antioch BART",0,134,51
+"373",1,938,"Eastbound Brentwood Park & Ride & Westbound American Ave",0,134,43
+"373",1,939,"Eastbound Antioch BART",1,134,42
+"375",1,940,"Eastbound Slatten Ranch Center",0,134,49
+"375",1,941,"Eastbound Antioch BART",1,134,48
+"370",1,942,"Westbound Pittsburg-Bay Point BART",1,134,50
+"370",1,943,"Eastbound Antioch BART",0,134,51
+"376",1,944,"Eastbound Kaiser",0,134,47
+"376",1,945,"Westbound Antioch BART",1,134,46
+"371",1,946,"Loop Pittsburg-Bay Point BART",1,134,28
+"373",1,947,"Eastbound Brentwood Park & Ride",0,134,27
+"373",1,948,"Eastbound Brentwood Park & Ride",0,135,27
+"373",1,949,"Eastbound Antioch BART",1,135,26
+"370",1,950,"Westbound Pittsburg-Bay Point BART",1,135,50
+"372",1,951,"Eastbound Los Medanos College",0,135,54
+"372",1,952,"Loop Pittsburg-Bay Point BART",1,135,55
+"370",1,953,"Eastbound Antioch BART",0,135,51
+"360",1,954,"Eastbound Los Medanos College",1,135,8
+"360",1,955,"Eastbound Antioch High School",0,135,9
+"373",1,956,"Eastbound Brentwood Park & Ride",0,135,27
+"371",1,957,"Loop Pittsburg-Bay Point BART",1,136,28
+"370",1,958,"Westbound Pittsburg-Bay Point BART",1,136,50
+"371",1,959,"Eastbound Antioch BART",0,136,78
+"373",1,960,"Eastbound Brentwood Park & Ride",0,136,27
+"373",1,961,"Eastbound Antioch BART",1,136,26
+"375",1,962,"Eastbound Slatten Ranch Center",0,136,49
+"375",1,963,"Eastbound Antioch BART",1,136,48
+"370",1,964,"Westbound Pittsburg-Bay Point BART",1,136,50
+"371",1,965,"Eastbound Antioch BART",0,136,78
+"370",1,966,"Westbound Pittsburg-Bay Point BART",1,137,50
+"371",1,967,"Eastbound Antioch BART",0,137,78
+"373",1,968,"Eastbound Brentwood Park & Ride",0,137,27
+"373",1,969,"Eastbound Antioch BART",1,137,26
+"370",1,970,"Westbound Pittsburg-Bay Point BART",1,137,50
+"372",1,971,"Eastbound Los Medanos College",0,137,54
+"372",1,972,"Loop Pittsburg-Bay Point BART",1,137,55
+"374",1,973,"Loop Pittsburg-Bay Point BART",0,137,25
+"370",1,974,"Eastbound Antioch BART",0,137,51
+"373",1,975,"Eastbound Brentwood Park & Ride",0,137,27
+"373",1,976,"Eastbound Antioch BART",1,137,26
+"375",1,977,"Eastbound Slatten Ranch Center",0,138,49
+"375",1,978,"Eastbound Antioch BART",1,138,48
+"377",1,979,"Hillcrest",0,138,45
+"377",1,980,"Westbound Antioch BART",1,138,44
+"371",1,981,"Loop Pittsburg-Bay Point BART",1,138,28
+"370",1,982,"Eastbound Antioch BART",0,138,51
+"371",1,983,"Loop Pittsburg-Bay Point BART",1,138,28
+"200X",1,984,"Westbound Amtrak Express",1,138,82
+"200X",1,985,"Eastbound Pittsburg-Bay Point BART Express",0,138,83
+"371",1,986,"Eastbound Antioch BART",0,138,78
+"370",1,987,"Westbound Pittsburg-Bay Point BART",1,138,50
+"371",1,988,"Eastbound Antioch BART",0,139,78
+"370",1,989,"Westbound Pittsburg-Bay Point BART",1,139,50
+"372",1,990,"Eastbound Los Medanos College",0,139,54
+"372",1,991,"Loop Pittsburg-Bay Point BART",1,139,55
+"370",1,992,"Eastbound Antioch BART",0,139,51
+"371",1,993,"Loop Pittsburg-Bay Point BART",1,139,28
+"371",1,994,"Loop Pittsburg-Bay Point BART",1,140,28
+"370",1,995,"Eastbound Antioch BART",0,140,51
+"375",1,996,"Eastbound Slatten Ranch Center",0,140,49
+"375",1,997,"Eastbound Antioch BART",1,140,48
+"377",1,998,"Hillcrest",0,140,45
+"377",1,999,"Westbound Antioch BART",1,140,44
+"376",1,1000,"Eastbound Kaiser",0,140,47
+"376",1,1001,"Westbound Antioch BART",1,140,46
+"370",1,1002,"Westbound Pittsburg-Bay Point BART",1,140,50
+"372",1,1003,"Eastbound Los Medanos College",0,140,54
+"372",1,1004,"Loop Pittsburg-Bay Point BART",1,140,55
+"370",1,1005,"Eastbound Antioch BART",0,140,51
+"370",1,1006,"Eastbound Antioch BART",0,141,51
+"375",1,1007,"Eastbound Slatten Ranch Center",0,141,49
+"375",1,1008,"Eastbound Antioch BART",1,141,48
+"370",1,1009,"Westbound Pittsburg-Bay Point BART",1,141,50
+"371",1,1010,"Eastbound Antioch BART",0,141,78
+"371",1,1011,"Loop Pittsburg-Bay Point BART",1,142,28
+"200X",1,1012,"Westbound Amtrak Express",1,142,82
+"200X",1,1013,"Eastbound Pittsburg-Bay Point BART Express",0,142,83
+"371",1,1014,"Loop Pittsburg-Bay Point BART",1,142,28
+"370",1,1015,"Eastbound Antioch BART",0,142,51
+"371",1,1016,"Loop Pittsburg-Bay Point BART",1,143,28
+"370",1,1017,"Eastbound Antioch BART",0,143,51
+"375",1,1018,"Eastbound Slatten Ranch Center",0,143,49
+"375",1,1019,"Eastbound Antioch BART",1,143,48
+"370",1,1020,"Westbound Pittsburg-Bay Point BART",1,143,50
+"371",1,1021,"Eastbound Antioch BART",0,143,78
+"370",1,1022,"Westbound Pittsburg-Bay Point BART",1,143,50
+"371",1,1023,"Eastbound Antioch BART",0,143,78
+"370",1,1024,"Westbound Pittsburg-Bay Point BART",1,144,50
+"200X",1,1025,"Westbound Amtrak Express",1,144,82
+"200X",1,1026,"Eastbound Pittsburg-Bay Point BART Express",0,144,83
+"372",1,1027,"Eastbound Los Medanos College",0,144,54
+"372",1,1028,"Loop Pittsburg-Bay Point BART",1,144,55
+"370",1,1029,"Eastbound Antioch BART",0,144,51
+"362",1,1030,"Eastbound Blue Goose Park",0,145,84
+"373",1,1031,"Eastbound Brentwood Park & Ride",0,145,27
+"373",1,1032,"Eastbound Antioch BART",1,145,26
+"375",1,1033,"Eastbound Slatten Ranch Center",0,145,49
+"375",1,1034,"Eastbound Antioch BART",1,145,48
+"372",1,1035,"Loop Pittsburg-Bay Point BART",1,145,55
+"370",1,1037,"Eastbound Antioch BART",0,145,51
+"370",1,1038,"Westbound Pittsburg-Bay Point BART",1,145,50
+"370",1,1039,"Eastbound Antioch BART",0,145,51
+"373",1,1041,"Eastbound Brentwood Park & Ride",0,146,27
+"373",1,1042,"Eastbound Antioch BART",1,146,26
+"371",1,1043,"Loop Pittsburg-Bay Point BART",1,146,28
+"372",1,1044,"Eastbound Los Medanos College",0,146,54
+"372",1,1045,"Loop Pittsburg-Bay Point BART",1,146,55
+"370",1,1046,"Eastbound Antioch BART",0,146,51
+"370",1,1048,"Westbound Pittsburg-Bay Point BART",1,146,50
+"374",2,1049,"Loop Pittsburg-Bay Point BART",0,201,25
+"371",2,1050,"Eastbound Antioch BART",0,201,78
+"371",2,1052,"Loop Pittsburg-Bay Point BART",1,201,28
+"374",2,1053,"Loop Pittsburg-Bay Point BART",0,201,25
+"371",2,1054,"Eastbound Antioch BART",0,201,78
+"371",2,1056,"Loop Pittsburg-Bay Point BART",1,201,28
+"374",2,1057,"Loop Pittsburg-Bay Point BART",0,201,25
+"371",2,1058,"Eastbound Antioch BART",0,201,78
+"371",2,1059,"Loop Pittsburg-Bay Point BART",1,201,28
+"374",2,1060,"Loop Pittsburg-Bay Point BART",0,201,25
+"371",2,1061,"Eastbound Antioch BART",0,201,78
+"371",2,1062,"Loop Pittsburg-Bay Point BART",1,201,28
+"374",2,1063,"Loop Pittsburg-Bay Point BART",0,201,25
+"371",2,1064,"Eastbound Antioch BART",0,201,78
+"371",2,1065,"Loop Pittsburg-Bay Point BART",1,201,28
+"371",2,1066,"Eastbound Antioch BART",0,201,78
+"373",2,1067,"Eastbound Brentwood Park & Ride",0,202,27
+"373",2,1068,"Eastbound Antioch BART",1,202,26
+"376",2,1069,"Eastbound Kaiser",0,202,47
+"376",2,1070,"Westbound Antioch BART",1,202,46
+"377",2,1071,"Hillcrest",0,202,45
+"377",2,1072,"Westbound Antioch BART",1,202,44
+"376",2,1073,"Eastbound Kaiser",0,202,47
+"376",2,1074,"Westbound Antioch BART",1,202,46
+"377",2,1075,"Hillcrest",0,202,45
+"377",2,1076,"Westbound Antioch BART",1,202,44
+"375",2,1077,"Eastbound Slatten Ranch Center",0,202,49
+"375",2,1078,"Eastbound Antioch BART",1,202,48
+"373",2,1080,"Eastbound Brentwood Park & Ride",0,202,27
+"373",2,1081,"Eastbound Antioch BART",1,202,26
+"377",2,1082,"Hillcrest",0,202,45
+"377",2,1083,"Westbound Antioch BART",1,202,44
+"376",2,1084,"Eastbound Kaiser",0,202,47
+"376",2,1085,"Westbound Antioch BART",1,202,46
+"375",2,1086,"Eastbound Slatten Ranch Center",0,202,49
+"375",2,1087,"Eastbound Antioch BART",1,202,48
+"373",2,1089,"Eastbound Brentwood Park & Ride",0,202,27
+"373",2,1092,"Eastbound Antioch BART",1,202,26
+"376",2,1093,"Eastbound Kaiser",0,202,47
+"376",2,1094,"Westbound Antioch BART",1,202,46
+"377",2,1095,"Hillcrest",0,202,45
+"377",2,1096,"Westbound Antioch BART",1,202,44
+"371",2,1097,"Loop Pittsburg-Bay Point BART",1,203,28
+"374",2,1098,"Loop Pittsburg-Bay Point BART",0,203,25
+"371",2,1099,"Eastbound Antioch BART",0,203,78
+"371",2,1101,"Loop Pittsburg-Bay Point BART",1,203,28
+"374",2,1102,"Loop Pittsburg-Bay Point BART",0,203,25
+"371",2,1103,"Eastbound Antioch BART",0,203,78
+"371",2,1104,"Loop Pittsburg-Bay Point BART",1,203,28
+"374",2,1105,"Loop Pittsburg-Bay Point BART",0,203,25
+"371",2,1106,"Eastbound Antioch BART",0,203,78
+"371",2,1107,"Loop Pittsburg-Bay Point BART",1,203,28
+"374",2,1108,"Loop Pittsburg-Bay Point BART",0,203,25
+"371",2,1109,"Eastbound Antioch BART",0,203,78
+"371",2,1110,"Loop Pittsburg-Bay Point BART",1,203,28
+"371",2,1111,"Eastbound Antioch BART",0,203,78
+"371",2,1112,"Loop Pittsburg-Bay Point BART",1,203,28
+"372",2,1113,"Loop Pittsburg-Bay Point BART",1,204,55
+"372",2,1114,"Eastbound Los Medanos College",0,204,54
+"372",2,1115,"Loop Pittsburg-Bay Point BART",1,204,55
+"372",2,1116,"Eastbound Los Medanos College",0,204,54
+"372",2,1117,"Loop Pittsburg-Bay Point BART",1,204,55
+"372",2,1118,"Eastbound Los Medanos College",0,204,54
+"372",2,1120,"Loop Pittsburg-Bay Point BART",1,204,55
+"372",2,1121,"Eastbound Los Medanos College",0,204,54
+"372",2,1122,"Loop Pittsburg-Bay Point BART",1,204,55
+"372",2,1123,"Eastbound Los Medanos College",0,204,54
+"372",2,1124,"Loop Pittsburg-Bay Point BART",1,204,55
+"372",2,1125,"Eastbound Los Medanos College",0,204,54
+"372",2,1128,"Loop Pittsburg-Bay Point BART",1,204,55
+"372",2,1129,"Eastbound Los Medanos College",0,204,54
+"372",2,1130,"Loop Pittsburg-Bay Point BART",1,204,55
+"372",2,1131,"Eastbound Los Medanos College",0,204,54
+"370",2,1132,"Westbound Pittsburg-Bay Point BART",1,205,50
+"370",2,1133,"Eastbound Antioch BART",0,205,51
+"370",2,1134,"Westbound Pittsburg-Bay Point BART",1,205,50
+"370",2,1135,"Eastbound Antioch BART",0,205,51
+"370",2,1136,"Westbound Pittsburg-Bay Point BART",1,205,50
+"370",2,1137,"Eastbound Antioch BART",0,205,51
+"370",2,1138,"Westbound Pittsburg-Bay Point BART",1,205,50
+"370",2,1139,"Eastbound Antioch BART",0,205,51
+"370",2,1140,"Westbound Pittsburg-Bay Point BART",1,205,50
+"370",2,1141,"Eastbound Antioch BART",0,205,51
+"370",2,1142,"Westbound Pittsburg-Bay Point BART",1,205,50
+"370",2,1143,"Eastbound Antioch BART",0,205,51
+"370",2,1144,"Westbound Pittsburg-Bay Point BART",1,205,50
+"370",2,1145,"Eastbound Antioch BART",0,205,51
+"370",2,1146,"Westbound Pittsburg-Bay Point BART",1,205,50
+"370",2,1147,"Eastbound Antioch BART",0,205,51
+"375",2,1148,"Eastbound Slatten Ranch Center",0,206,49
+"375",2,1149,"Eastbound Antioch BART",1,206,48
+"373",2,1150,"Eastbound Brentwood Park & Ride",0,206,27
+"373",2,1151,"Eastbound Antioch BART",1,206,26
+"375",2,1152,"Eastbound Slatten Ranch Center",0,206,49
+"375",2,1153,"Eastbound Antioch BART",1,206,48
+"373",2,1154,"Eastbound Brentwood Park & Ride",0,206,27
+"373",2,1155,"Eastbound Antioch BART",1,206,26
+"377",2,1156,"Hillcrest",0,206,45
+"377",2,1157,"Westbound Antioch BART",1,206,44
+"376",2,1158,"Eastbound Kaiser",0,206,47
+"376",2,1159,"Westbound Antioch BART",1,206,46
+"375",2,1160,"Eastbound Slatten Ranch Center",0,206,49
+"375",2,1161,"Eastbound Antioch BART",1,206,48
+"373",2,1162,"Eastbound Brentwood Park & Ride",0,206,27
+"373",2,1163,"Eastbound Antioch BART",1,206,26
+"375",2,1164,"Eastbound Slatten Ranch Center",0,206,49
+"375",2,1165,"Eastbound Antioch BART",1,206,48
+"373",2,1166,"Eastbound Brentwood Park & Ride",0,206,27
+"373",2,1167,"Eastbound Antioch BART",1,206,26
+"376",2,1168,"Eastbound Kaiser",0,206,47
+"376",2,1169,"Westbound Antioch BART",1,206,46
+"376",2,1170,"Eastbound Kaiser",0,207,47
+"376",2,1171,"Westbound Antioch BART",1,207,46
+"375",2,1172,"Eastbound Slatten Ranch Center",0,207,49
+"375",2,1173,"Eastbound Antioch BART",1,207,48
+"373",2,1176,"Eastbound Brentwood Park & Ride",0,207,27
+"373",2,1177,"Eastbound Antioch BART",1,207,26
+"376",2,1178,"Eastbound Kaiser",0,207,47
+"376",2,1179,"Westbound Antioch BART",1,207,46
+"377",2,1180,"Hillcrest",0,207,45
+"377",2,1181,"Westbound Antioch BART",1,207,44
+"376",2,1184,"Eastbound Kaiser",0,207,47
+"376",2,1187,"Westbound Antioch BART",1,207,46
+"375",2,1188,"Eastbound Slatten Ranch Center",0,207,49
+"375",2,1190,"Eastbound Antioch BART",1,207,48
+"373",2,1191,"Eastbound Brentwood Park & Ride",0,207,27
+"373",2,1192,"Eastbound Antioch BART",1,207,26
+"377",2,1193,"Hillcrest",0,207,45
+"377",2,1194,"Westbound Antioch BART",1,207,44
+"376",2,1195,"Eastbound Kaiser",0,207,47
+"376",2,1196,"Westbound Antioch BART",1,207,46
+"377",2,1197,"Hillcrest",0,207,45
+"377",2,1198,"Westbound Antioch BART",1,207,44
+"375",2,1199,"Eastbound Slatten Ranch Center",0,207,49
+"375",2,1200,"Eastbound Antioch BART",1,207,48
+"373",2,1201,"Eastbound Brentwood Park & Ride",0,207,27
+"373",2,1202,"Eastbound Antioch BART",1,207,26
+"370",2,1203,"Westbound Pittsburg-Bay Point BART",1,208,50
+"370",2,1204,"Eastbound Antioch BART",0,208,51
+"370",2,1205,"Westbound Pittsburg-Bay Point BART",1,208,50
+"370",2,1206,"Eastbound Antioch BART",0,208,51
+"370",2,1207,"Westbound Pittsburg-Bay Point BART",1,208,50
+"370",2,1208,"Eastbound Antioch BART",0,208,51
+"370",2,1209,"Westbound Pittsburg-Bay Point BART",1,208,50
+"370",2,1210,"Eastbound Antioch BART",0,208,51
+"370",2,1211,"Westbound Pittsburg-Bay Point BART",1,208,50
+"370",2,1212,"Eastbound Antioch BART",0,208,51
+"370",2,1213,"Westbound Pittsburg-Bay Point BART",1,208,50
+"370",2,1214,"Eastbound Antioch BART",0,208,51
+"370",2,1215,"Westbound Pittsburg-Bay Point BART",1,208,50
+"370",2,1216,"Eastbound Antioch BART",0,208,51
+"373",2,1217,"Eastbound Brentwood Park & Ride",0,209,27
+"373",2,1218,"Eastbound Antioch BART",1,209,26
+"375",2,1219,"Eastbound Slatten Ranch Center",0,209,49
+"375",2,1220,"Eastbound Antioch BART",1,209,48
+"373",2,1221,"Eastbound Brentwood Park & Ride",0,209,27
+"373",2,1222,"Eastbound Antioch BART",1,209,26
+"376",2,1223,"Eastbound Kaiser",0,209,47
+"376",2,1224,"Westbound Antioch BART",1,209,46
+"375",2,1225,"Eastbound Slatten Ranch Center",0,209,49
+"375",2,1226,"Eastbound Antioch BART",1,209,48
+"373",2,1227,"Eastbound Brentwood Park & Ride",0,209,27
+"373",2,1228,"Eastbound Antioch BART",1,209,26
+"375",2,1229,"Eastbound Slatten Ranch Center",0,209,49
+"375",2,1230,"Eastbound Antioch BART",1,209,48
+"373",2,1231,"Eastbound Brentwood Park & Ride",0,209,27
+"373",2,1232,"Eastbound Antioch BART",1,209,26
+"375",2,1233,"Eastbound Slatten Ranch Center",0,209,49
+"375",2,1234,"Eastbound Antioch BART",1,209,48
+"373",2,1235,"Eastbound Brentwood Park & Ride",0,209,27
+"373",2,1236,"Eastbound Antioch BART",1,209,26
+"375",2,1237,"Eastbound Slatten Ranch Center",0,209,49
+"375",2,1238,"Eastbound Antioch BART",1,209,48
+"371",2,1239,"Loop Pittsburg-Bay Point BART",1,210,28
+"374",2,1240,"Loop Pittsburg-Bay Point BART",0,210,25
+"371",2,1241,"Eastbound Antioch BART",0,210,78
+"371",2,1242,"Loop Pittsburg-Bay Point BART",1,210,28
+"374",2,1243,"Loop Pittsburg-Bay Point BART",0,210,25
+"371",2,1244,"Eastbound Antioch BART",0,210,78
+"371",2,1245,"Loop Pittsburg-Bay Point BART",1,210,28
+"374",2,1246,"Loop Pittsburg-Bay Point BART",0,210,25
+"371",2,1247,"Eastbound Antioch BART",0,210,78
+"371",2,1248,"Loop Pittsburg-Bay Point BART",1,210,28
+"374",2,1249,"Loop Pittsburg-Bay Point BART",0,210,25
+"371",2,1250,"Eastbound Antioch BART",0,210,78
+"371",2,1251,"Loop Pittsburg-Bay Point BART",1,210,28
+"371",2,1252,"Eastbound Antioch BART",0,210,78
+"372",2,1253,"Loop Pittsburg-Bay Point BART",1,211,55
+"372",2,1254,"Eastbound Los Medanos College",0,211,54
+"372",2,1255,"Loop Pittsburg-Bay Point BART",1,211,55
+"372",2,1256,"Eastbound Los Medanos College",0,211,54
+"372",2,1257,"Loop Pittsburg-Bay Point BART",1,211,55
+"372",2,1258,"Eastbound Los Medanos College",0,211,54
+"372",2,1259,"Loop Pittsburg-Bay Point BART",1,211,55
+"372",2,1260,"Eastbound Los Medanos College",0,211,54
+"372",2,1261,"Loop Pittsburg-Bay Point BART",1,211,55
+"372",2,1262,"Eastbound Los Medanos College",0,211,54
+"372",2,1263,"Loop Pittsburg-Bay Point BART",1,211,55
+"372",2,1264,"Eastbound Los Medanos College",0,211,54
+"372",2,1265,"Loop Pittsburg-Bay Point BART",1,211,55
+"372",2,1266,"Eastbound Los Medanos College",0,211,54
+"370",2,1267,"Westbound Pittsburg-Bay Point BART",1,212,50
+"370",2,1268,"Eastbound Antioch BART",0,212,51
+"370",2,1269,"Westbound Pittsburg-Bay Point BART",1,212,50
+"370",2,1270,"Eastbound Antioch BART",0,212,51
+"370",2,1271,"Westbound Pittsburg-Bay Point BART",1,212,50
+"370",2,1272,"Eastbound Antioch BART",0,212,51
+"370",2,1273,"Westbound Pittsburg-Bay Point BART",1,212,50
+"370",2,1274,"Eastbound Antioch BART",0,212,51
+"370",2,1275,"Westbound Pittsburg-Bay Point BART",1,212,50
+"370",2,1276,"Eastbound Antioch BART",0,212,51
+"370",2,1277,"Westbound Pittsburg-Bay Point BART",1,212,50
+"370",2,1278,"Eastbound Antioch BART",0,212,51
+"370",2,1279,"Westbound Pittsburg-Bay Point BART",1,212,50
+"370",2,1280,"Eastbound Antioch BART",0,212,51
+"370",2,1281,"Westbound Pittsburg-Bay Point BART",1,212,50
+"370",2,1282,"Eastbound Antioch BART",0,212,51
+"377",2,1283,"Hillcrest",0,213,45
+"377",2,1284,"Westbound Antioch BART",1,213,44
+"376",2,1285,"Eastbound Kaiser",0,213,47
+"376",2,1286,"Westbound Antioch BART",1,213,46
+"377",2,1287,"Hillcrest",0,213,45
+"377",2,1288,"Westbound Antioch BART",1,213,44
+"375",2,1289,"Eastbound Slatten Ranch Center",0,213,49
+"375",2,1290,"Eastbound Antioch BART",1,213,48
+"373",2,1291,"Eastbound Brentwood Park & Ride",0,213,27
+"373",2,1292,"Eastbound Antioch BART",1,213,26
+"377",2,1293,"Hillcrest",0,213,45
+"377",2,1294,"Westbound Antioch BART",1,213,44
+"376",2,1295,"Eastbound Kaiser",0,213,47
+"376",2,1296,"Westbound Antioch BART",1,213,46
+"377",2,1297,"Hillcrest",0,213,45
+"377",2,1298,"Westbound Antioch BART",1,213,44
+"376",2,1299,"Eastbound Kaiser",0,213,47
+"376",2,1300,"Westbound Antioch BART",1,213,46
+"377",2,1301,"Hillcrest",0,213,45
+"377",2,1302,"Westbound Antioch BART",1,213,44
+"376",2,1303,"Eastbound Kaiser",0,213,47
+"376",2,1304,"Westbound Antioch BART",1,213,46
+"377",2,1305,"Hillcrest",0,213,45
+"377",2,1306,"Westbound Antioch BART",1,213,44
+"375",2,1307,"Eastbound Slatten Ranch Center",0,213,49
+"375",2,1308,"Eastbound Antioch BART",1,213,48
+"370",2,1309,"Westbound Pittsburg-Bay Point BART",1,214,50
+"370",2,1310,"Eastbound Antioch BART",0,214,51
+"370",2,1311,"Westbound Pittsburg-Bay Point BART",1,214,50
+"370",2,1312,"Eastbound Antioch BART",0,214,51
+"370",2,1313,"Westbound Pittsburg-Bay Point BART",1,214,50
+"370",2,1314,"Eastbound Antioch BART",0,214,51
+"370",2,1315,"Westbound Pittsburg-Bay Point BART",1,214,50
+"370",2,1316,"Eastbound Antioch BART",0,214,51
+"370",2,1317,"Westbound Pittsburg-Bay Point BART",1,214,50
+"370",2,1318,"Eastbound Antioch BART",0,214,51
+"370",2,1319,"Westbound Pittsburg-Bay Point BART",1,214,50
+"370",2,1320,"Eastbound Antioch BART",0,214,51
+"370",2,1321,"Westbound Pittsburg-Bay Point BART",1,214,50
+"370",2,1354,"Eastbound Antioch BART",0,214,51
+"374",3,1355,"Loop Pittsburg-Bay Point BART",0,301,25
+"371",3,1356,"Eastbound Antioch BART",0,301,78
+"371",3,1357,"Loop Pittsburg-Bay Point BART",1,301,28
+"374",3,1358,"Loop Pittsburg-Bay Point BART",0,301,25
+"371",3,1359,"Eastbound Antioch BART",0,301,78
+"371",3,1360,"Loop Pittsburg-Bay Point BART",1,301,28
+"374",3,1361,"Loop Pittsburg-Bay Point BART",0,301,25
+"371",3,1362,"Eastbound Antioch BART",0,301,78
+"371",3,1363,"Loop Pittsburg-Bay Point BART",1,301,28
+"374",3,1364,"Loop Pittsburg-Bay Point BART",0,301,25
+"371",3,1365,"Eastbound Antioch BART",0,301,78
+"371",3,1366,"Loop Pittsburg-Bay Point BART",1,301,28
+"374",3,1367,"Loop Pittsburg-Bay Point BART",0,301,25
+"371",3,1368,"Eastbound Antioch BART",0,301,78
+"371",3,1369,"Loop Pittsburg-Bay Point BART",1,301,28
+"371",3,1370,"Eastbound Antioch BART",0,301,78
+"373",3,1371,"Eastbound Brentwood Park & Ride",0,302,27
+"373",3,1372,"Eastbound Antioch BART",1,302,26
+"376",3,1373,"Eastbound Kaiser",0,302,47
+"376",3,1374,"Westbound Antioch BART",1,302,46
+"377",3,1375,"Hillcrest",0,302,45
+"377",3,1376,"Westbound Antioch BART",1,302,44
+"376",3,1377,"Eastbound Kaiser",0,302,47
+"376",3,1378,"Westbound Antioch BART",1,302,46
+"377",3,1379,"Hillcrest",0,302,45
+"377",3,1380,"Westbound Antioch BART",1,302,44
+"375",3,1381,"Eastbound Slatten Ranch Center",0,302,49
+"375",3,1382,"Eastbound Antioch BART",1,302,48
+"373",3,1383,"Eastbound Brentwood Park & Ride",0,302,27
+"373",3,1384,"Eastbound Antioch BART",1,302,26
+"377",3,1385,"Hillcrest",0,302,45
+"377",3,1386,"Westbound Antioch BART",1,302,44
+"376",3,1387,"Eastbound Kaiser",0,302,47
+"376",3,1388,"Westbound Antioch BART",1,302,46
+"375",3,1389,"Eastbound Slatten Ranch Center",0,302,49
+"375",3,1390,"Eastbound Antioch BART",1,302,48
+"373",3,1391,"Eastbound Brentwood Park & Ride",0,302,27
+"373",3,1392,"Eastbound Antioch BART",1,302,26
+"376",3,1393,"Eastbound Kaiser",0,302,47
+"376",3,1394,"Westbound Antioch BART",1,302,46
+"377",3,1395,"Hillcrest",0,302,45
+"377",3,1396,"Westbound Antioch BART",1,302,44
+"371",3,1397,"Loop Pittsburg-Bay Point BART",1,303,28
+"374",3,1398,"Loop Pittsburg-Bay Point BART",0,303,25
+"371",3,1399,"Eastbound Antioch BART",0,303,78
+"371",3,1400,"Loop Pittsburg-Bay Point BART",1,303,28
+"374",3,1401,"Loop Pittsburg-Bay Point BART",0,303,25
+"371",3,1402,"Eastbound Antioch BART",0,303,78
+"371",3,1403,"Loop Pittsburg-Bay Point BART",1,303,28
+"374",3,1404,"Loop Pittsburg-Bay Point BART",0,303,25
+"371",3,1405,"Eastbound Antioch BART",0,303,78
+"371",3,1406,"Loop Pittsburg-Bay Point BART",1,303,28
+"374",3,1407,"Loop Pittsburg-Bay Point BART",0,303,25
+"371",3,1408,"Eastbound Antioch BART",0,303,78
+"371",3,1409,"Loop Pittsburg-Bay Point BART",1,303,28
+"371",3,1410,"Eastbound Antioch BART",0,303,78
+"371",3,1411,"Loop Pittsburg-Bay Point BART",1,303,28
+"372",3,1412,"Loop Pittsburg-Bay Point BART",1,304,55
+"372",3,1413,"Eastbound Los Medanos College",0,304,54
+"372",3,1414,"Loop Pittsburg-Bay Point BART",1,304,55
+"372",3,1415,"Eastbound Los Medanos College",0,304,54
+"372",3,1416,"Loop Pittsburg-Bay Point BART",1,304,55
+"372",3,1417,"Eastbound Los Medanos College",0,304,54
+"372",3,1418,"Loop Pittsburg-Bay Point BART",1,304,55
+"372",3,1419,"Eastbound Los Medanos College",0,304,54
+"372",3,1420,"Loop Pittsburg-Bay Point BART",1,304,55
+"372",3,1421,"Eastbound Los Medanos College",0,304,54
+"372",3,1422,"Loop Pittsburg-Bay Point BART",1,304,55
+"372",3,1423,"Eastbound Los Medanos College",0,304,54
+"372",3,1424,"Loop Pittsburg-Bay Point BART",1,304,55
+"372",3,1425,"Eastbound Los Medanos College",0,304,54
+"372",3,1426,"Loop Pittsburg-Bay Point BART",1,304,55
+"372",3,1427,"Eastbound Los Medanos College",0,304,54
+"370",3,1428,"Westbound Pittsburg-Bay Point BART",1,305,50
+"370",3,1429,"Eastbound Antioch BART",0,305,51
+"370",3,1430,"Westbound Pittsburg-Bay Point BART",1,305,50
+"370",3,1431,"Eastbound Antioch BART",0,305,51
+"370",3,1432,"Westbound Pittsburg-Bay Point BART",1,305,50
+"370",3,1433,"Eastbound Antioch BART",0,305,51
+"370",3,1434,"Westbound Pittsburg-Bay Point BART",1,305,50
+"370",3,1435,"Eastbound Antioch BART",0,305,51
+"370",3,1436,"Westbound Pittsburg-Bay Point BART",1,305,50
+"370",3,1437,"Eastbound Antioch BART",0,305,51
+"370",3,1438,"Westbound Pittsburg-Bay Point BART",1,305,50
+"201X",1,1471,"Eastbound Pittsburg-Bay Point BART Express",0,121,7
+"201X",1,1472,"Westbound Concord BART Express",1,121,69
+"201X",1,1473,"Eastbound Pittsburg-Bay Point BART Express",0,120,7
+"201X",1,1474,"Westbound Concord BART Express",1,120,69
+"201X",1,1475,"Eastbound Pittsburg-Bay Point BART Express",0,125,7
+"201X",1,1476,"Eastbound Pittsburg-Bay Point BART Express",0,106,7
+"201X",1,1477,"Westbound Concord BART Express",1,125,69
+"201X",1,1478,"Westbound Concord BART Express",1,106,69
+"370",3,2295,"Eastbound Antioch BART",0,305,51
+"370",3,2296,"Westbound Pittsburg-Bay Point BART",1,305,50
+"370",3,2297,"Eastbound Antioch BART",0,305,51
+"370",3,2298,"Westbound Pittsburg-Bay Point BART",1,305,50
+"370",3,2299,"Eastbound Antioch BART",0,305,51
+"375",3,2300,"Eastbound Slatten Ranch Center",0,306,49
+"375",3,2301,"Eastbound Antioch BART",1,306,48
+"373",3,2302,"Eastbound Brentwood Park & Ride",0,306,27
+"373",3,2303,"Eastbound Antioch BART",1,306,26
+"375",3,2304,"Eastbound Slatten Ranch Center",0,306,49
+"375",3,2305,"Eastbound Antioch BART",1,306,48
+"373",3,2306,"Eastbound Brentwood Park & Ride",0,306,27
+"373",3,2307,"Eastbound Antioch BART",1,306,26
+"377",3,2308,"Hillcrest",0,306,45
+"377",3,2309,"Westbound Antioch BART",1,306,44
+"376",3,2310,"Eastbound Kaiser",0,306,47
+"376",3,2311,"Westbound Antioch BART",1,306,46
+"375",3,2312,"Eastbound Slatten Ranch Center",0,306,49
+"375",3,2313,"Eastbound Antioch BART",1,306,48
+"373",3,2314,"Eastbound Brentwood Park & Ride",0,306,27
+"373",3,2315,"Eastbound Antioch BART",1,306,26
+"375",3,2316,"Eastbound Slatten Ranch Center",0,306,49
+"375",3,2317,"Eastbound Antioch BART",1,306,48
+"373",3,2318,"Eastbound Brentwood Park & Ride",0,306,27
+"373",3,2319,"Eastbound Antioch BART",1,306,26
+"376",3,2320,"Eastbound Kaiser",0,306,47
+"376",3,2321,"Westbound Antioch BART",1,306,46
+"376",3,2322,"Eastbound Kaiser",0,307,47
+"376",3,2323,"Westbound Antioch BART",1,307,46
+"375",3,2324,"Eastbound Slatten Ranch Center",0,307,49
+"375",3,2325,"Eastbound Antioch BART",1,307,48
+"373",3,2326,"Eastbound Brentwood Park & Ride",0,307,27
+"373",3,2327,"Eastbound Antioch BART",1,307,26
+"376",3,2328,"Eastbound Kaiser",0,307,47
+"376",3,2329,"Westbound Antioch BART",1,307,46
+"377",3,2330,"Hillcrest",0,307,45
+"377",3,2331,"Westbound Antioch BART",1,307,44
+"376",3,2332,"Eastbound Kaiser",0,307,47
+"376",3,2333,"Westbound Antioch BART",1,307,46
+"375",3,2334,"Eastbound Slatten Ranch Center",0,307,49
+"375",3,2335,"Eastbound Antioch BART",1,307,48
+"373",3,2336,"Eastbound Brentwood Park & Ride",0,307,27
+"373",3,2337,"Eastbound Antioch BART",1,307,26
+"377",3,2338,"Hillcrest",0,307,45
+"377",3,2339,"Westbound Antioch BART",1,307,44
+"376",3,2340,"Eastbound Kaiser",0,307,47
+"376",3,2341,"Westbound Antioch BART",1,307,46
+"377",3,2342,"Hillcrest",0,307,45
+"377",3,2343,"Westbound Antioch BART",1,307,44
+"375",3,2344,"Eastbound Slatten Ranch Center",0,307,49
+"375",3,2345,"Eastbound Antioch BART",1,307,48
+"373",3,2346,"Eastbound Brentwood Park & Ride",0,307,27
+"373",3,2347,"Eastbound Antioch BART",1,307,26
+"370",3,2348,"Westbound Pittsburg-Bay Point BART",1,308,50
+"370",3,2349,"Eastbound Antioch BART",0,308,51
+"370",3,2350,"Westbound Pittsburg-Bay Point BART",1,308,50
+"370",3,2351,"Eastbound Antioch BART",0,308,51
+"370",3,2352,"Westbound Pittsburg-Bay Point BART",1,308,50
+"370",3,2353,"Eastbound Antioch BART",0,308,51
+"370",3,2354,"Westbound Pittsburg-Bay Point BART",1,308,50
+"370",3,2355,"Eastbound Antioch BART",0,308,51
+"370",3,2356,"Westbound Pittsburg-Bay Point BART",1,308,50
+"370",3,2357,"Eastbound Antioch BART",0,308,51
+"370",3,2358,"Westbound Pittsburg-Bay Point BART",1,308,50
+"370",3,2359,"Eastbound Antioch BART",0,308,51
+"370",3,2360,"Westbound Pittsburg-Bay Point BART",1,308,50
+"370",3,2361,"Eastbound Antioch BART",0,308,51
+"373",3,2362,"Eastbound Brentwood Park & Ride",0,309,27
+"373",3,2363,"Eastbound Antioch BART",1,309,26
+"375",3,2364,"Eastbound Slatten Ranch Center",0,309,49
+"375",3,2365,"Eastbound Antioch BART",1,309,48
+"373",3,2366,"Eastbound Brentwood Park & Ride",0,309,27
+"373",3,2367,"Eastbound Antioch BART",1,309,26
+"376",3,2368,"Eastbound Kaiser",0,309,47
+"376",3,2369,"Westbound Antioch BART",1,309,46
+"375",3,2370,"Eastbound Slatten Ranch Center",0,309,49
+"375",3,2371,"Eastbound Antioch BART",1,309,48
+"373",3,2372,"Eastbound Brentwood Park & Ride",0,309,27
+"373",3,2373,"Eastbound Antioch BART",1,309,26
+"375",3,2374,"Eastbound Slatten Ranch Center",0,309,49
+"375",3,2375,"Eastbound Antioch BART",1,309,48
+"373",3,2376,"Eastbound Brentwood Park & Ride",0,309,27
+"373",3,2377,"Eastbound Antioch BART",1,309,26
+"375",3,2378,"Eastbound Slatten Ranch Center",0,309,49
+"375",3,2379,"Eastbound Antioch BART",1,309,48
+"373",3,2380,"Eastbound Brentwood Park & Ride",0,309,27
+"373",3,2381,"Eastbound Antioch BART",1,309,26
+"375",3,2382,"Eastbound Slatten Ranch Center",0,309,49
+"375",3,2383,"Eastbound Antioch BART",1,309,48
+"371",3,2384,"Loop Pittsburg-Bay Point BART",1,310,28
+"374",3,2385,"Loop Pittsburg-Bay Point BART",0,310,25
+"371",3,2386,"Eastbound Antioch BART",0,310,78
+"371",3,2387,"Loop Pittsburg-Bay Point BART",1,310,28
+"374",3,2388,"Loop Pittsburg-Bay Point BART",0,310,25
+"371",3,2389,"Eastbound Antioch BART",0,310,78
+"371",3,2390,"Loop Pittsburg-Bay Point BART",1,310,28
+"374",3,2391,"Loop Pittsburg-Bay Point BART",0,310,25
+"371",3,2392,"Eastbound Antioch BART",0,310,78
+"371",3,2393,"Loop Pittsburg-Bay Point BART",1,310,28
+"374",3,2394,"Loop Pittsburg-Bay Point BART",0,310,25
+"371",3,2395,"Eastbound Antioch BART",0,310,78
+"371",3,2396,"Loop Pittsburg-Bay Point BART",1,310,28
+"371",3,2397,"Eastbound Antioch BART",0,310,78
+"372",3,2398,"Loop Pittsburg-Bay Point BART",1,311,55
+"372",3,2399,"Eastbound Los Medanos College",0,311,54
+"372",3,2400,"Loop Pittsburg-Bay Point BART",1,311,55
+"372",3,2401,"Eastbound Los Medanos College",0,311,54
+"372",3,2402,"Loop Pittsburg-Bay Point BART",1,311,55
+"372",3,2403,"Eastbound Los Medanos College",0,311,54
+"372",3,2404,"Loop Pittsburg-Bay Point BART",1,311,55
+"372",3,2405,"Eastbound Los Medanos College",0,311,54
+"372",3,2406,"Loop Pittsburg-Bay Point BART",1,311,55
+"372",3,2407,"Eastbound Los Medanos College",0,311,54
+"372",3,2408,"Loop Pittsburg-Bay Point BART",1,311,55
+"372",3,2409,"Eastbound Los Medanos College",0,311,54
+"372",3,2410,"Loop Pittsburg-Bay Point BART",1,311,55
+"372",3,2411,"Eastbound Los Medanos College",0,311,54
+"370",3,2412,"Westbound Pittsburg-Bay Point BART",1,312,50
+"370",3,2413,"Eastbound Antioch BART",0,312,51
+"370",3,2414,"Westbound Pittsburg-Bay Point BART",1,312,50
+"370",3,2415,"Eastbound Antioch BART",0,312,51
+"370",3,2416,"Westbound Pittsburg-Bay Point BART",1,312,50
+"370",3,2417,"Eastbound Antioch BART",0,312,51
+"370",3,2418,"Westbound Pittsburg-Bay Point BART",1,312,50
+"370",3,2419,"Eastbound Antioch BART",0,312,51
+"370",3,2420,"Westbound Pittsburg-Bay Point BART",1,312,50
+"370",3,2421,"Eastbound Antioch BART",0,312,51
+"370",3,2422,"Westbound Pittsburg-Bay Point BART",1,312,50
+"370",3,2423,"Eastbound Antioch BART",0,312,51
+"370",3,2424,"Westbound Pittsburg-Bay Point BART",1,312,50
+"370",3,2425,"Eastbound Antioch BART",0,312,51
+"370",3,2426,"Westbound Pittsburg-Bay Point BART",1,312,50
+"370",3,2427,"Eastbound Antioch BART",0,312,51
+"377",3,2428,"Hillcrest",0,313,45
+"377",3,2429,"Westbound Antioch BART",1,313,44
+"376",3,2430,"Eastbound Kaiser",0,313,47
+"376",3,2431,"Westbound Antioch BART",1,313,46
+"377",3,2432,"Hillcrest",0,313,45
+"377",3,2433,"Westbound Antioch BART",1,313,44
+"375",3,2434,"Eastbound Slatten Ranch Center",0,313,49
+"375",3,2435,"Eastbound Antioch BART",1,313,48
+"373",3,2436,"Eastbound Brentwood Park & Ride",0,313,27
+"373",3,2437,"Eastbound Antioch BART",1,313,26
+"377",3,2438,"Hillcrest",0,313,45
+"377",3,2439,"Westbound Antioch BART",1,313,44
+"376",3,2440,"Eastbound Kaiser",0,313,47
+"376",3,2441,"Westbound Antioch BART",1,313,46
+"377",3,2442,"Hillcrest",0,313,45
+"377",3,2443,"Westbound Antioch BART",1,313,44
+"376",3,2444,"Eastbound Kaiser",0,313,47
+"376",3,2445,"Westbound Antioch BART",1,313,46
+"377",3,2446,"Hillcrest",0,313,45
+"377",3,2447,"Westbound Antioch BART",1,313,44
+"376",3,2448,"Eastbound Kaiser",0,313,47
+"376",3,2449,"Westbound Antioch BART",1,313,46
+"377",3,2450,"Hillcrest",0,313,45
+"377",3,2451,"Westbound Antioch BART",1,313,44
+"375",3,2452,"Eastbound Slatten Ranch Center",0,313,49
+"375",3,2453,"Eastbound Antioch BART",1,313,48
+"370",3,2454,"Westbound Pittsburg-Bay Point BART",1,314,50
+"370",3,2455,"Eastbound Antioch BART",0,314,51
+"370",3,2456,"Westbound Pittsburg-Bay Point BART",1,314,50
+"370",3,2457,"Eastbound Antioch BART",0,314,51
+"370",3,2458,"Westbound Pittsburg-Bay Point BART",1,314,50
+"370",3,2459,"Eastbound Antioch BART",0,314,51
+"370",3,2460,"Westbound Pittsburg-Bay Point BART",1,314,50
+"370",3,2461,"Eastbound Antioch BART",0,314,51
+"370",3,2462,"Westbound Pittsburg-Bay Point BART",1,314,50
+"370",3,2463,"Eastbound Antioch BART",0,314,51
+"370",3,2464,"Westbound Pittsburg-Bay Point BART",1,314,50
+"370",3,2465,"Eastbound Antioch BART",0,314,51
+"370",3,2466,"Westbound Pittsburg-Bay Point BART",1,314,50
+"370",3,2467,"Eastbound Antioch BART",0,314,51
